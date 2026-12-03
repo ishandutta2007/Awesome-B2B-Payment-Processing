@@ -128,26 +128,20 @@ A curated list of the best open-source B2B payment processing software, payment 
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global B2B payments market processes roughly **$97T–$109T** in annual transaction volume, with the B2B payment software, platform, and processing infrastructure segment valued at **$1.5T–$1.78T** (2026) and growing at a 10%–15% CAGR. The sector is **moderately fragmented**: while core clearing and settlement rails remain concentrated among legacy banks and card networks, the software and orchestration layer is highly competitive across thousands of API-first fintechs, AP/AR automation suites, and regional specialists.
 
-* [Intuit QuickBooks Payments](https://intuit.com) - Integrated B2B payment processing inside QuickBooks Online enabling businesses to accept ACH bank transfers, credit cards, Apple Pay, and instant e-invoice payments with automatic reconciliation.
-
-* [BILL (formerly Bill.com)](https://bill.com) - AI-powered financial operations platform and B2B payment network automating accounts payable (AP) approvals, accounts receivable (AR) invoicing, and domestic/international ACH, wire, and check payments.
-
-* [Melio](https://melio.com) - B2B accounts payable and receivable payment platform enabling small businesses to pay vendor bills via ACH or credit card even when suppliers only accept checks or wire transfers.
-
-* [Stripe (Payments, Invoicing & Connect)](https://stripe.com) - Global financial infrastructure platform powering B2B ACH Direct Debit, wire transfers, SEPA, Level 2/3 corporate card optimization, hosted invoices, and marketplace split payouts.
-
-* [Tipalti](https://tipalti.com) - End-to-end global payables and mass payout automation platform handling supplier onboarding, W-9/W-8 tax compliance, AI invoice OCR, and B2B payments across 196 countries.
-
-* [HighRadius](https://highradius.com) - Autonomous finance platform for mid-size and enterprise teams automating B2B electronic invoicing, AI-prioritized collections, cash application, and accounts payable.
-
-* [Versapay](https://versapay.com) - Collaborative accounts receivable and B2B payments network connecting suppliers and buyers to automate invoice-to-cash, ERP reconciliation, and digital payments.
-
-* [Plooto](https://plooto.com) - End-to-end accounts payable and receivable automation software streamlining domestic and cross-border EFT/ACH B2B payments, approval workflows, and QuickBooks/Xero sync.
-
-* [Veem](https://veem.com) - Global B2B payments network enabling small and mid-sized businesses to send and receive domestic and international wire/ACH payments with real-time tracking and ERP sync.
-
-* [Routable](https://routable.com) - B2B accounts payable and mass payout automation platform offering multi-level approval workflows, vendor onboarding, W-9 collection, and real-time ERP synchronization.
-
-* [Adyen](https://adyen.com) - Enterprise end-to-end payments platform supporting global B2B acquiring, local bank transfers, open banking, virtual cards, and platform payouts.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| [Stripe (Payments, Invoicing & Connect)](https://stripe.com) | Global financial infrastructure platform powering B2B ACH Direct Debit, wire transfers, SEPA, Level 2/3 corporate card optimization, hosted invoices, and marketplace split payouts. | **$0/mo**; 2.9% + $0.30/card tx; 0.8% ACH (capped at $5) | No free tier or free trial; pay-as-you-go per transaction from day one | **$159B** valuation (Feb 2026); ~$5.8B–$6.8B rev |
+| [Intuit QuickBooks Payments](https://intuit.com) | Integrated B2B payment processing inside QuickBooks Online enabling businesses to accept ACH bank transfers, credit cards, Apple Pay, and instant e-invoice payments with automatic reconciliation. | **$0/mo** gateway fee; 1% ACH; 2.99% online card | No free processing tier; QuickBooks Online offers a **30-day free trial** (standard tx fees apply) | **~$71B–$76B** market cap (Intuit); $21.4B rev |
+| [Adyen](https://adyen.com) | Enterprise end-to-end payments platform supporting global B2B acquiring, local bank transfers, open banking, virtual cards, and platform payouts. | **Interchange++** + ~$0.10–$0.13 + 0.48%–0.60% markup (monthly minimums apply) | No free tier or self-serve free trial; enterprise sales demo & contract required | **~$27B–$30B** market cap; ~$3.3B–$3.5B TTM rev |
+| [Tipalti](https://tipalti.com) | End-to-end global payables and mass payout automation platform handling supplier onboarding, W-9/W-8 tax compliance, AI invoice OCR, and B2B payments across 196 countries. | **$99–$149/mo** (core AP) + per-tx & FX fees | No free tier or self-serve free trial; sales-led demo/pilot only | **$8.3B** peak valuation; $200M+ ARR |
+| [BILL (formerly Bill.com)](https://bill.com) | AI-powered financial operations platform and B2B payment network automating accounts payable (AP) approvals, accounts receivable (AR) invoicing, and domestic/international ACH, wire, and check payments. | **$49/user/mo** (Essentials) + tx fees | Risk-free **free trial** on AP/AR software (standard per-transaction fees still apply) | **~$5.3B–$5.5B** market cap; $1.65B FY rev |
+| [HighRadius](https://highradius.com) | Autonomous finance platform for mid-size and enterprise teams automating B2B electronic invoicing, AI-prioritized collections, cash application, and accounts payable. | **~$50,000+/yr** (enterprise module-based quote) | No free tier or free trial; enterprise demo & scoping consultation required | **$3.1B** valuation; ~$250M–$300M+ est. ARR |
+| [Melio](https://melio.com) | B2B accounts payable and receivable payment platform enabling small businesses to pay vendor bills via ACH or credit card even when suppliers only accept checks or wire transfers. | **$0/mo** (Go plan); 2.9% card-to-ACH; $1.50/check | **Free forever (Go)**: 1 user, 5 free ACH/mo, 10 lifetime accounting syncs | **$2.5B** acquisition (Xero); ~$150M–$187M est. rev |
+| [Versapay](https://versapay.com) | Collaborative accounts receivable and B2B payments network connecting suppliers and buyers to automate invoice-to-cash, ERP reconciliation, and digital payments. | **~$100–$500+/mo** (quote-based by volume & ERP) | No free tier or free trial; live product demo via sales only | **~$100M** take-private (2020); ~$40M–$70M est. rev |
+| [Veem](https://veem.com) | Global B2B payments network enabling small and mid-sized businesses to send and receive domestic and international wire/ACH payments with real-time tracking and ERP sync. | **$0/mo** (Free plan); Paid from **$14.99–$24.99/mo** | **Free forever** basic plan; occasional **30-day free trial** on Premium | **~$101M–$120M** raised; ~$25M–$27M est. rev |
+| [Routable](https://routable.com) | B2B accounts payable and mass payout automation platform offering multi-level approval workflows, vendor onboarding, W-9 collection, and real-time ERP synchronization. | **$1,250/mo** (Growth plan) + tx fees | No free tier or self-serve free trial; sales demo required | **~$46M+** raised; ~$18M–$21M est. rev |
+| [Plooto](https://plooto.com) | End-to-end accounts payable and receivable automation software streamlining domestic and cross-border EFT/ACH B2B payments, approval workflows, and QuickBooks/Xero sync. | **$9/mo** (Go, firm-managed) or **$32/mo** (Grow) | **30-day free trial** on core AP/AR plans | **~$30M** raised; ~$15.1M est. rev |
