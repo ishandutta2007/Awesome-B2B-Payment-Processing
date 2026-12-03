@@ -37,52 +37,52 @@ A curated, SEO-friendly directory of the best **open-source B2B payment processi
 
 ### 🔀 Payment Orchestration Switches, Gateways & Routing Engines
 
-* **[Hyperswitch (Juspay)](https://hyperswitch.io)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) — Open-source, modular financial switch and payment orchestrator written in Rust supporting smart multi-processor routing, B2B ACH/wire/card acceptance, automatic retries, and unified reconciliation across 50+ gateways.
-* **[Omnipay](https://thephpleague.com)** [![GitHub stars](https://img.shields.io/github/stars/thephpleague/omnipay?style=social&color=white)](https://github.com/thephpleague/omnipay/stargazers) — Framework-agnostic, multi-gateway payment processing library for PHP providing a unified API across dozens of global payment processors.
-* **[Kill Bill](https://killbill.io)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) — Enterprise-grade open-source subscription billing and payment orchestration platform featuring plugin connectors for Stripe, Adyen, Braintree, Authorize.Net, and banking rails.
-* **[Active Merchant (Shopify)](https://github.com/activemerchant/active_merchant)** [![GitHub stars](https://img.shields.io/github/stars/activemerchant/active_merchant?style=social&color=white)](https://github.com/activemerchant/active_merchant/stargazers) — Battle-tested open-source Ruby abstraction library for integrating credit card, ACH, and B2B merchant gateways cleanly.
-* **[Pay (Rails)](https://github.com/pay-rails/pay)** [![GitHub stars](https://img.shields.io/github/stars/pay-rails/pay?style=social&color=white)](https://github.com/pay-rails/pay/stargazers) — Open-source payments engine for Ruby on Rails supporting Stripe, Braintree, Paddle, and Lemon Squeezy with built-in B2B invoicing and webhook handling.
+* **[Hyperswitch (Juspay)](https://hyperswitch.io)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) — Open-source, modular financial switch and payment orchestrator written in Rust supporting smart multi-processor routing, B2B ACH/wire/card acceptance, automatic retries, and unified reconciliation across 50+ gateways.
+* **[Omnipay](https://thephpleague.com)** [![GitHub_Stars](https://img.shields.io/github/stars/thephpleague/omnipay?style=social&color=white)](https://github.com/thephpleague/omnipay/stargazers) — Framework-agnostic, multi-gateway payment processing library for PHP providing a unified API across dozens of global payment processors.
+* **[Kill Bill](https://killbill.io)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) — Enterprise-grade open-source subscription billing and payment orchestration platform featuring plugin connectors for Stripe, Adyen, Braintree, Authorize.Net, and banking rails.
+* **[Active Merchant (Shopify)](https://github.com/activemerchant/active_merchant)** [![GitHub_Stars](https://img.shields.io/github/stars/activemerchant/active_merchant?style=social&color=white)](https://github.com/activemerchant/active_merchant/stargazers) — Battle-tested open-source Ruby abstraction library for integrating credit card, ACH, and B2B merchant gateways cleanly.
+* **[Pay (Rails)](https://github.com/pay-rails/pay)** [![GitHub_Stars](https://img.shields.io/github/stars/pay-rails/pay?style=social&color=white)](https://github.com/pay-rails/pay/stargazers) — Open-source payments engine for Ruby on Rails supporting Stripe, Braintree, Paddle, and Lemon Squeezy with built-in B2B invoicing and webhook handling.
 
 ---
 
 ### 🏛️ ACH, SEPA, Fedwire & ISO 20022 Banking Rail Processors
 
-* **[Moov ACH](https://moov.io)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) — Open-source Go library and HTTP service for reading, writing, and validating NACHA ACH (`CCD`, `CTX`, `PPD`) files for automated B2B bank debits and disbursements.
-* **[Rafiki (Interledger)](https://rafiki.dev)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers) — Open-source Interledger Protocol (ILP) service enabling digital wallets and financial institutions to execute instant cross-currency B2B push payments.
-* **[php-sepa-xml](https://github.com/digitick/php-sepa-xml)** [![GitHub stars](https://img.shields.io/github/stars/digitick/php-sepa-xml?style=social&color=white)](https://github.com/digitick/php-sepa-xml/stargazers) — Open-source library for generating SEPA Credit Transfer (`pain.001`) and SEPA Direct Debit (`pain.008`) XML files for automated European B2B settlements.
-* **[Moov Wire & ISO 20022](https://github.com/moov-io/wire)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/wire?style=social&color=white)](https://github.com/moov-io/wire/stargazers) — Open-source Go libraries for generating and parsing Fedwire and ISO 20022 (`pain.001`, `pain.008`, `camt.053`) corporate payment and bank statement messages.
+* **[Moov ACH](https://moov.io)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) — Open-source Go library and HTTP service for reading, writing, and validating NACHA ACH (`CCD`, `CTX`, `PPD`) files for automated B2B bank debits and disbursements.
+* **[Rafiki (Interledger)](https://rafiki.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers) — Open-source Interledger Protocol (ILP) service enabling digital wallets and financial institutions to execute instant cross-currency B2B push payments.
+* **[php-sepa-xml](https://github.com/digitick/php-sepa-xml)** [![GitHub_Stars](https://img.shields.io/github/stars/digitick/php-sepa-xml?style=social&color=white)](https://github.com/digitick/php-sepa-xml/stargazers) — Open-source library for generating SEPA Credit Transfer (`pain.001`) and SEPA Direct Debit (`pain.008`) XML files for automated European B2B settlements.
+* **[Moov Wire & ISO 20022](https://github.com/moov-io/wire)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/wire?style=social&color=white)](https://github.com/moov-io/wire/stargazers) — Open-source Go libraries for generating and parsing Fedwire and ISO 20022 (`pain.001`, `pain.008`, `camt.053`) corporate payment and bank statement messages.
 
 ---
 
 ### 📒 Programmable Double-Entry Ledgers, Escrow & Treasury Sub-Ledgers
 
-* **[TigerBeetle](https://tigerbeetle.com)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) — Mission-critical, high-throughput distributed financial accounting database engineered for extreme safety, strict consistency, and speed in high-volume B2B payment clearing.
-* **[Formance Ledger (Numary)](https://formance.com)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) — Open-source programmable financial ledger and money-movement orchestration platform engineered for B2B marketplaces, split payments, and automated reconciliation.
-* **[Blnk](https://blnkfinance.com)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) — Open-source financial ledger engine written in Go for building B2B wallets, escrow workflows, multi-currency accounts, and real-time balance tracking.
+* **[TigerBeetle](https://tigerbeetle.com)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) — Mission-critical, high-throughput distributed financial accounting database engineered for extreme safety, strict consistency, and speed in high-volume B2B payment clearing.
+* **[Formance Ledger (Numary)](https://formance.com)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) — Open-source programmable financial ledger and money-movement orchestration platform engineered for B2B marketplaces, split payments, and automated reconciliation.
+* **[Blnk](https://blnkfinance.com)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) — Open-source financial ledger engine written in Go for building B2B wallets, escrow workflows, multi-currency accounts, and real-time balance tracking.
 
 ---
 
 ### 🌐 Core Banking, Clearing Houses & Interoperable Payment Networks
 
-* **[Apache Fineract](https://apache.org)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) — Mature open-source core banking and financial services platform supporting corporate accounts, batch payment files, loan/credit lines, and double-entry accounting.
-* **[Mojaloop](https://mojaloop.io)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers) — Linux Foundation open-source reference model for payment interoperability connecting banks, payment processors, and merchants for instant push B2B/P2P transfers.
+* **[Apache Fineract](https://apache.org)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) — Mature open-source core banking and financial services platform supporting corporate accounts, batch payment files, loan/credit lines, and double-entry accounting.
+* **[Mojaloop](https://mojaloop.io)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers) — Linux Foundation open-source reference model for payment interoperability connecting banks, payment processors, and merchants for instant push B2B/P2P transfers.
 
 ---
 
 ### 🧾 Open-Source Invoicing, Accounts Payable (AP) & Accounts Receivable (AR) Suites
 
-* **[Odoo Accounting & Batch Payments](https://odoo.com)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Modular open-source ERP and accounting suite supporting online invoice payments, SEPA/NACHA batch payment files, vendor bill OCR, and automated bank reconciliation.
-* **[ERPNext Accounting](https://erpnext.com)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) — Comprehensive open-source ERP featuring Payment Order batching, supplier payout approvals, payment request links, and multi-currency bank reconciliation.
-* **[Invoice Ninja](https://invoiceninja.com)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) — Leading open-source invoicing, vendor bill, and payment suite featuring self-service client portals, recurring invoices, automated reminders, and 40+ payment gateways.
-* **[Akaunting](https://akaunting.com)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) — Free, open-source online accounting software supporting customer payment portals, vendor bills, expense tracking, and multi-currency transactions.
-* **[Crater](https://craterapp.com)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) — Open-source invoicing and expense-tracking app built with Laravel & Vue for freelancers and SMBs managing B2B client billing and payments.
+* **[Odoo Accounting & Batch Payments](https://odoo.com)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Modular open-source ERP and accounting suite supporting online invoice payments, SEPA/NACHA batch payment files, vendor bill OCR, and automated bank reconciliation.
+* **[ERPNext Accounting](https://erpnext.com)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) — Comprehensive open-source ERP featuring Payment Order batching, supplier payout approvals, payment request links, and multi-currency bank reconciliation.
+* **[Invoice Ninja](https://invoiceninja.com)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) — Leading open-source invoicing, vendor bill, and payment suite featuring self-service client portals, recurring invoices, automated reminders, and 40+ payment gateways.
+* **[Akaunting](https://akaunting.com)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) — Free, open-source online accounting software supporting customer payment portals, vendor bills, expense tracking, and multi-currency transactions.
+* **[Crater](https://craterapp.com)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) — Open-source invoicing and expense-tracking app built with Laravel & Vue for freelancers and SMBs managing B2B client billing and payments.
 
 ---
 
 ### ⚡ Subscription, Usage-Based Billing & Crypto B2B Settlement Engines
 
-* **[Lago](https://getlago.com)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) — Open-source metering and usage-based billing API supporting automated B2B invoice generation, prepaid credits, tax calculation, and payment gateway integrations.
-* **[BTCPay Server](https://btcpayserver.org)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers) — Self-hosted, open-source cryptocurrency payment processor featuring automated B2B invoice settlement, Lightning Network support, and zero third-party fees.
+* **[Lago](https://getlago.com)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) — Open-source metering and usage-based billing API supporting automated B2B invoice generation, prepaid credits, tax calculation, and payment gateway integrations.
+* **[BTCPay Server](https://btcpayserver.org)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers) — Self-hosted, open-source cryptocurrency payment processor featuring automated B2B invoice settlement, Lightning Network support, and zero third-party fees.
 
 ---
 
@@ -134,3 +134,12 @@ Contributions are welcome! Please feel free to submit a Pull Request with new op
 ## 📄 License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-B2B-Payment-Processing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-B2B-Payment-Processing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-B2B-Payment-Processing_growth.svg">
+  </picture>
+</a>
